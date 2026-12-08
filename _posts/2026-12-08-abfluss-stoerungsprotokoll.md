@@ -4,7 +4,11 @@ title: "Abflussprobleme im Mehrparteienhaus: Ein Störungsprotokoll richtig füh
 slug: abfluss-stoerungsprotokoll
 category: "Abfluss & Kanal"
 description: "Wie Mieter und Hausverwaltungen wiederkehrende Abflussprobleme dokumentieren und wichtige Informationen für den Fachbetrieb sammeln."
+image: /assets/images/abfluss-protokoll.svg
+image_alt: "Waschbecken und Notizblock zur Dokumentation von Abflussproblemen"
 ---
+
+<img src="{{ '/assets/images/abfluss-protokoll.svg' | relative_url }}" alt="Waschbecken und Notizblock zur Dokumentation von Abflussproblemen" width="1200" height="675" style="width:100%;height:auto;border-radius:12px;">
 
 Ein ungewöhnliches Geräusch im Badezimmer verschwindet manchmal ebenso schnell, wie es aufgetreten ist. Wenn sich Auffälligkeiten wiederholen, hilft eine kurze Dokumentation der Hausverwaltung und dem Fachbetrieb bei der Einordnung. Sie ersetzt keine technische Untersuchung.
 
