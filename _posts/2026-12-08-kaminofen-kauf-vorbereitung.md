@@ -4,7 +4,11 @@ title: "Vor dem Ofenkauf: Welche Unterlagen gehören in Ihre Kamin-Mappe?"
 slug: kaminofen-kauf-vorbereitung
 category: "Kamin & Sanierung"
 description: "Eine praktische Checkliste für Eigentümer in Österreich, die einen Holzofen planen und das erste Fachgespräch gut vorbereiten möchten."
+image: /assets/images/kaminofen-vorbereitung.svg
+image_alt: "Holzofen neben einer Mappe mit Planungsunterlagen"
 ---
+
+<img src="{{ '/assets/images/kaminofen-vorbereitung.svg' | relative_url }}" alt="Holzofen neben einer Mappe mit Planungsunterlagen" width="1200" height="675" style="width:100%;height:auto;border-radius:12px;">
 
 Ein neuer Holzofen beginnt nicht im Schauraum, sondern mit einer Bestandsaufnahme zu Hause. Wer seine Unterlagen früh sammelt, kann beim Gespräch mit dem Rauchfangkehrer gezielter fragen und vermeidet unnötige Anschaffungen.
 
