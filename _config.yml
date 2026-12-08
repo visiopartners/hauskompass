@@ -1,0 +1,6 @@
+title: HausKompass
+description: Praktisches Wissen rund um Haus, Garten, Wohnen und Technik in Österreich.
+url: https://visiopartners.github.io
+baseurl: /hauskompass
+lang: de-AT
+permalink: /ratgeber/:slug/
