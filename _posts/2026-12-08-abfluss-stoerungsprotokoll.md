@@ -34,6 +34,6 @@ Vermeiden Sie absichtliche Belastungstests, das Öffnen von Revisionsschächten 
 
 ## Geräusche genauer einordnen
 
-Wer insbesondere gluckernde Geräusche beobachtet, findet eine weiterführende Erklärung im <a href="https://kanalfix.at/ratgeber/gurgelnde-geraeusche-in-den-rohren/" rel="nofollow">KanalFix-Ratgeber zu gurgelnden Abflussrohren</a>. Die genaue Ursache muss vor Ort geprüft werden.
+Wer insbesondere gluckernde Geräusche beobachtet, findet eine weiterführende Erklärung im <a href="https://kanalfix.at/ratgeber/gurgelnde-geraeusche-in-den-rohren/">KanalFix-Ratgeber zu gurgelnden Abflussrohren</a>. Die genaue Ursache muss vor Ort geprüft werden.
 
 Ein sachliches Protokoll spart Rückfragen: Es enthält Beobachtungen statt Vermutungen, dokumentiert die Meldung und hilft dabei, wiederkehrende Störungen nachvollziehbar zu machen.
