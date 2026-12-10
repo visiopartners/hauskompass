@@ -18,7 +18,7 @@ Sammeln Sie die vorhandene Bedienungsanleitung, die Modellbezeichnung, das ungef
 
 ## Wartung ist Vorsorge, keine Reparaturgarantie
 
-Bei einem störungsfrei arbeitenden Gerät steht die regelmäßige fachgerechte Wartung im Vordergrund. Dazu gehören je nach Gerät Reinigung, Funktions- und Sicherheitskontrollen sowie die Dokumentation der Arbeiten. Welche Leistungen ein Fachbetrieb für unterschiedliche Buderus-Geräte anbietet, erläutert die Seite zur <a href="https://thermovio.at/buderus-thermenwartung.html" rel="nofollow">Buderus-Thermenwartung und zum Thermenservice in Wien</a> von Thermovio.
+Bei einem störungsfrei arbeitenden Gerät steht die regelmäßige fachgerechte Wartung im Vordergrund. Dazu gehören je nach Gerät Reinigung, Funktions- und Sicherheitskontrollen sowie die Dokumentation der Arbeiten. Welche Leistungen ein Fachbetrieb für unterschiedliche Buderus-Geräte anbietet, erläutert die Seite zur <a href="https://thermovio.at/buderus-thermenwartung.html">Buderus-Thermenwartung und zum Thermenservice in Wien</a> von Thermovio.
 
 Auch die <a href="https://www.wien.gv.at/wohnen/hitze-kohlenmonoxid">Stadt Wien empfiehlt die jährliche Wartung von Gasgeräten und regelmäßige Überprüfungen durch den Rauchfangkehrer</a>. Die Wartung ersetzt nicht die vorgeschriebenen Überprüfungen der Abgasanlage.
 
@@ -28,7 +28,7 @@ Wiederholte Störungsmeldungen, unerwartete Ausfälle oder unzuverlässige Warmw
 
 ## Reparatur und Austausch vergleichen
 
-Bei einem größeren Defekt sollten neben den unmittelbaren Reparaturkosten auch Ersatzteilverfügbarkeit, bisherige Störungen und die geplante weitere Nutzung berücksichtigt werden. Ein Austausch kann zusätzliche Anforderungen an Abgasführung, bauliche Gegebenheiten und die Abstimmung mit der Hausverwaltung mit sich bringen. Einen Überblick über die angebotenen Leistungen bei <a href="https://thermovio.at/buderus-thermenreparatur-thermentausch.html" rel="nofollow">Buderus-Thermenreparatur und Thermentausch</a> bietet Thermovio. Die konkrete Entscheidung sollte auf einem fachlichen Befund beruhen; bei einer Modernisierung sind auch alternative Heizsysteme und geltende Anforderungen zu prüfen.
+Bei einem größeren Defekt sollten neben den unmittelbaren Reparaturkosten auch Ersatzteilverfügbarkeit, bisherige Störungen und die geplante weitere Nutzung berücksichtigt werden. Ein Austausch kann zusätzliche Anforderungen an Abgasführung, bauliche Gegebenheiten und die Abstimmung mit der Hausverwaltung mit sich bringen. Einen Überblick über die angebotenen Leistungen bei <a href="https://thermovio.at/buderus-thermenreparatur-thermentausch.html">Buderus-Thermenreparatur und Thermentausch</a> bietet Thermovio. Die konkrete Entscheidung sollte auf einem fachlichen Befund beruhen; bei einer Modernisierung sind auch alternative Heizsysteme und geltende Anforderungen zu prüfen.
 
 In Mietwohnungen empfiehlt es sich, vor größeren Aufträgen die Zuständigkeit und Kostenübernahme mit der Vermieterseite zu klären. Bewahren Sie Angebote, Befunde und Freigaben gemeinsam auf.
 
