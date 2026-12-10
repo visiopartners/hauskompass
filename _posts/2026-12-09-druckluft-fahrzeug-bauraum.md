@@ -16,7 +16,7 @@ Druckluft übernimmt in vielen Nutzfahrzeugen wichtige Aufgaben. Die Speicherung
 
 Ein niedrigeres Bauteilgewicht allein macht ein Fahrzeug noch nicht effizienter. Entscheidend ist auch, ob sich die Komponente sinnvoll anordnen lässt und die vorgesehenen Wartungszugänge erhalten bleiben. Unterschiedliche Werkstoffe und Geometrien können je nach Anwendung sinnvoll sein. Aluminium und Edelstahl sind beispielsweise Optionen, die hinsichtlich ihrer Eignung im konkreten System geprüft werden müssen.
 
-Die <a href="https://sag.at/product/compressed-air-tanks/" rel="nofollow">fahrzeugspezifischen Lösungen für Druckluftspeicher</a> von SAG zeigen, wie Werkstoffwahl und flexible Geometrien bei industriellen Anwendungen zusammenkommen können. Die Produktseite ist eine Herstellerinformation und keine unabhängige Freigabe für ein bestimmtes Fahrzeug.
+Die <a href="https://sag.at/product/compressed-air-tanks/">fahrzeugspezifischen Lösungen für Druckluftspeicher</a> von SAG zeigen, wie Werkstoffwahl und flexible Geometrien bei industriellen Anwendungen zusammenkommen können. Die Produktseite ist eine Herstellerinformation und keine unabhängige Freigabe für ein bestimmtes Fahrzeug.
 
 ## Was gehört in die Projektunterlagen?
 
