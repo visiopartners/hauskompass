@@ -22,7 +22,7 @@ Ein kryogenes Tanksystem muss deshalb anders betrachtet werden als ein Speicher 
 
 Die Wahl der Speicherform hängt unter anderem von den vorgesehenen Routen, der Nutzlast, den Betriebszeiten und der tatsächlich verfügbaren Betankungsinfrastruktur ab. Auch der Umgang mit längeren Standzeiten gehört in eine professionelle Einsatzplanung. Allgemeine Angaben zur Reichweite lassen sich nicht ohne Weiteres auf ein anderes Fahrzeug übertragen.
 
-Ein Beispiel aus der Industrie sind die von SAG beschriebenen <a href="https://sag.at/product/hydrogen/" rel="nofollow">mobilen Tanksysteme für flüssigen Wasserstoff</a>. Die Produktdarstellung verdeutlicht, dass die Speichertechnik selbst ein Entwicklungsfeld für Nutzfahrzeuge ist.
+Ein Beispiel aus der Industrie sind die von SAG beschriebenen <a href="https://sag.at/product/hydrogen/">mobilen Tanksysteme für flüssigen Wasserstoff</a>. Die Produktdarstellung verdeutlicht, dass die Speichertechnik selbst ein Entwicklungsfeld für Nutzfahrzeuge ist.
 
 ## Klimawirkung und Betrieb getrennt bewerten
 
