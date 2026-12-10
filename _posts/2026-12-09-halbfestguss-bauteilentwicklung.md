@@ -22,7 +22,7 @@ Für die Bauteilentwicklung ist unter anderem interessant, wie sich Formfüllung
 
 Am Anfang steht ein Anforderungsprofil: Welche Belastungen treten im Betrieb auf? Welche Flächen müssen nachbearbeitet werden? Welche Eigenschaften sind für die spätere Montage relevant? Erst dann lässt sich beurteilen, ob ein alternatives Gussverfahren für die geplante Serie geeignet sein könnte.
 
-Ein industrielles Anwendungsbeispiel liefert SAG mit seiner Darstellung der <a href="https://sag.at/your-added-value/metal-technologies/rheocasting/" rel="nofollow">Halbfestguss-Technologie für Aluminiumbauteile</a>. Die Herstellerinformationen geben einen Einblick in den Einsatz des Verfahrens bei industriellen Komponenten, ersetzen aber keine bauteilspezifischen Nachweise.
+Ein industrielles Anwendungsbeispiel liefert SAG mit seiner Darstellung der <a href="https://sag.at/your-added-value/metal-technologies/rheocasting/">Halbfestguss-Technologie für Aluminiumbauteile</a>. Die Herstellerinformationen geben einen Einblick in den Einsatz des Verfahrens bei industriellen Komponenten, ersetzen aber keine bauteilspezifischen Nachweise.
 
 ## Forschung als zweite Perspektive
 
