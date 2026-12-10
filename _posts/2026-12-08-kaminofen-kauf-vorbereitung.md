@@ -31,7 +31,7 @@ Bitten Sie Anbieter um eine getrennte Darstellung von Gerät, Lieferung, Montage
 - Müssen Luftversorgung oder bauliche Gegebenheiten berücksichtigt werden?
 - Welche Arbeiten sollen vor der Bestellung abgeschlossen sein?
 
-Die technische Eignung und die örtlich geltenden Anforderungen müssen Fachleute beurteilen. Kaufen Sie den Ofen erst, wenn die entscheidenden Fragen geklärt sind. Eine ergänzende Darstellung der Anschlussbedingungen finden Sie im <a href="https://kaminsanierung-profi.at/tipps/kaminofen-an-bestehenden-schornstein-anschliessen/" rel="nofollow">Ratgeber zum Anschluss eines Kaminofens an einen bestehenden Schornstein</a>.
+Die technische Eignung und die örtlich geltenden Anforderungen müssen Fachleute beurteilen. Kaufen Sie den Ofen erst, wenn die entscheidenden Fragen geklärt sind. Eine ergänzende Darstellung der Anschlussbedingungen finden Sie im <a href="https://kaminsanierung-profi.at/tipps/kaminofen-an-bestehenden-schornstein-anschliessen/">Ratgeber zum Anschluss eines Kaminofens an einen bestehenden Schornstein</a>.
 
 ## Ihre Mappe für später
 
