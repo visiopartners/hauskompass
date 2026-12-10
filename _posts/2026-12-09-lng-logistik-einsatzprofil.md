@@ -22,7 +22,7 @@ Bei Fahrzeugen erfordert dieser Zustand eine geeignete thermische Isolierung. Di
 
 Eine Spedition sollte nicht nur typische Tageskilometer betrachten. Auch Wochenendpausen, saisonale Schwankungen, Umleitungen und die Verfügbarkeit geeigneter Tankstellen beeinflussen die Einsatzfähigkeit. Reichweitenwerte aus Produktunterlagen sind deshalb anhand realistischer Fahrprofile einzuordnen.
 
-Die SAG-Produktinformationen über <a href="https://sag.at/your-added-value/liquefied-natural-gas-lng/" rel="nofollow">kryogene Kraftstoffbehälter für LNG-Anwendungen</a> veranschaulichen, weshalb Isolierung, Abmessungen und Servicezugänglichkeit wichtige Merkmale solcher Systeme sind. Angaben des Herstellers gelten für die jeweils beschriebenen Produkte und Bedingungen.
+Die SAG-Produktinformationen über <a href="https://sag.at/your-added-value/liquefied-natural-gas-lng/">kryogene Kraftstoffbehälter für LNG-Anwendungen</a> veranschaulichen, weshalb Isolierung, Abmessungen und Servicezugänglichkeit wichtige Merkmale solcher Systeme sind. Angaben des Herstellers gelten für die jeweils beschriebenen Produkte und Bedingungen.
 
 ## Wirtschaftlichkeit und Emissionen
 
