@@ -33,7 +33,7 @@ Eine einfache Tabelle mit den Spalten „Kontakt“, „erledigt am“ und „be
 
 ## Transport und Verwaltung als getrennte Aufgaben behandeln
 
-Am eigentlichen Umzugstag wird die Aufmerksamkeit vor allem für Möbeltransport, Schlüssel und die Einrichtung benötigt. Deshalb ist es hilfreich, nicht alle organisatorischen Aufgaben auf diesen Tag zu legen. Weitere Hinweise für die Vorbereitung finden Sie in den [Umzugstipps von Umzug Easy](https://umzug-easy.com/umzugstipps/).
+Am eigentlichen Umzugstag wird die Aufmerksamkeit vor allem für Möbeltransport, Schlüssel und die Einrichtung benötigt. Deshalb ist es hilfreich, nicht alle organisatorischen Aufgaben auf diesen Tag zu legen. Für die zeitliche Abstimmung mit dem Möbeltransport und den übrigen Aufgaben bietet die [Umzug-Checkliste von Umzug Easy](https://umzug-easy.com/umzugstipps/umzug-checkliste/) einen ergänzenden Überblick.
 
 Legen Sie wichtige Unterlagen in eine eigene Tasche, die während des Transports erreichbar bleibt. Dazu können die Wohnungsunterlagen, Verträge und bereits vorbereitete Bestätigungen gehören.
 
