@@ -39,4 +39,6 @@ Die <a href="https://www.wien.gv.at/gesundheit/erste-hilfe-kohlenmonoxid-vergift
 
 Bewahren Sie Anleitungen, Wartungsberichte und Kontaktinformationen so auf, dass sie auch ohne Internetverbindung verfügbar sind. Vereinbaren Sie mit Fachleuten die notwendige Prüfung und klären Sie die Bedienung, bevor Sie die Feuerstätte nutzen.
 
+Für die allgemeine Krisenvorsorge empfiehlt das <a href="https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500329" rel="nofollow">österreichische Verwaltungsportal im Ratgeber zum Verhalten bei Blackout</a> unter anderem Absprachen im Haushalt und warme Kleidung oder Decken als kurzfristige Möglichkeit, sich warm zu halten. Auch ohne zusätzliche Feuerstätte können Sie diese Vorkehrungen treffen.
+
 Eine zusätzliche Wärmequelle ist nur ein Teil der Vorsorge. Wer den technischen Bestand kennt und die zuständigen Fachleute früh einbindet, schafft eine verlässlichere Grundlage für die weitere Planung.

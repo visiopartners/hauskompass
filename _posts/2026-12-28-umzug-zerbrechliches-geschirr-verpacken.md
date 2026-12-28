@@ -30,7 +30,7 @@ Beschriften Sie die Kartons an gut sichtbaren Seiten mit dem Zielraum und einem 
 
 Legen Sie die Dinge für die erste Mahlzeit im neuen Zuhause in eine separat gekennzeichnete Kiste. Diese sollte leicht erreichbar bleiben und nicht unter schweren Gegenständen stehen.
 
-Weitere Anregungen zur Planung bietet der [Umzugsblog für Wien](https://umzug-wien.at/blog.html). Für organisatorische Schritte rund um den Wohnungswechsel stellt das <a href="https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/3/Seite.180510" rel="nofollow">österreichische Verwaltungsportal eine Checkliste vor dem Umzug</a> bereit.
+Für organisatorische Schritte rund um den Wohnungswechsel stellt das <a href="https://www.oesterreich.gv.at/de/themen/bauen_und_wohnen/umzug/3/Seite.180510" rel="nofollow">österreichische Verwaltungsportal eine Checkliste vor dem Umzug</a> bereit.
 
 ## Beim Transport klare Absprachen treffen
 
