@@ -16,7 +16,21 @@ Ein vereister Gefrierschrank ist nicht nur unübersichtlich: Schubladen lassen s
 
 Notieren Sie, welche Lebensmittel vorhanden sind und wo sie liegen. Planen Sie deren Verwendung rechtzeitig, damit die Menge vor einer notwendigen Abtauaktion möglichst überschaubar ist. Prüfen Sie die Anweisungen zur Lagerung auf den jeweiligen Verpackungen.
 
-Während der Reinigung müssen gefrorene Waren ausreichend kalt bleiben. Bereiten Sie deshalb geeignete Kühlmöglichkeiten vor und halten Sie die Unterbrechung möglichst kurz. Ob ein Produkt nach einer Erwärmung noch sicher verwendet werden kann, hängt von Lebensmittel und Zustand ab; im Zweifel die jeweiligen Lebensmittelsicherheitshinweise beachten.
+Eine Vorratsliste auf Papier oder am Handy vermeidet unnötiges Suchen bei offener Tür. Ein Beispiel für einen kleinen Haushalt:
+
+| Fach | Vorrat (Beispiel) | Menge | Plan |
+| --- | --- | --- | --- |
+| Oben | Brot, datiert | 4 Portionen | vor der Gerätepflege einplanen |
+| Mitte | Gemüse, beschriftet | 2 Packungen | gefroren zwischenlagern |
+| Unten | Selbst gekochte Suppe | 3 Behälter | gefroren zwischenlagern |
+
+Erfassen Sie nach Möglichkeit auch Einfrierdatum und Lagerhinweise. Die Liste sagt nichts über die tatsächliche Genusstauglichkeit aus.
+
+## Die Kühlkette vor dem Abtauen planen
+
+Organisieren Sie möglichst ein anderes funktionsfähiges Gefriergerät mit ausreichendem Platz. Falls das nicht möglich ist, planen Sie den Vorratsabbau rechtzeitig und verschieben Sie eine nicht dringende Gerätepflege, bis eine geeignete Zwischenlagerung gesichert ist. Ein Wintertag in Österreich macht Balkon oder Fensterbrett nicht automatisch zu einem sicheren Gefrierplatz: Sonne und Temperaturschwankungen sind schwer kontrollierbar.
+
+Bei einer geplanten Verwendung lassen sich geeignete Lebensmittel im Kühlschrank auftauen; beachten Sie die Verpackungshinweise. Die <a href="https://www.efsa.europa.eu/at/safe2eat/proper-food-handling" rel="nofollow">Europäische Behörde für Lebensmittelsicherheit (EFSA) erklärt den sicheren Umgang mit Lebensmitteln</a>. Bei unklarer Kühlkette verderbliche Lebensmittel nicht auf Verdacht verzehren. Eine Inventur ersetzt keine Beurteilung der Lebensmittelsicherheit.
 
 ## Das Gerät nach Anleitung vorbereiten
 
@@ -32,7 +46,7 @@ Für die Suche nach einem passenden Ersatzteil sind Hersteller und vollständige
 
 ## Den Alltag danach vereinfachen
 
-Ordnen Sie Lebensmittel nach Kategorien und beschriften Sie Behälter mit Inhalt und Datum. Halten Sie die Tür möglichst kurz geöffnet und achten Sie darauf, dass keine Verpackung das Schließen behindert. Stellen Sie Temperatur und Betrieb nach der Bedienungsanleitung wieder ein.
+Ordnen Sie Lebensmittel nach Kategorien und beschriften Sie Behälter mit Inhalt und Datum. Halten Sie die Tür möglichst kurz geöffnet und achten Sie darauf, dass keine Verpackung das Schließen behindert. Stellen Sie Temperatur und Betrieb nach der Bedienungsanleitung wieder ein. Räumen Sie die gefrorenen Vorräte erst zurück, wenn das Gerät laut Hersteller wieder die erforderliche Lagertemperatur erreicht hat.
 
 Das <a href="https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/beim-gefrierschrank-den-stromverbrauch-im-auge" rel="nofollow">Umweltbundesamt informiert über den energiesparenden Umgang mit Gefriergeräten</a>.
 
