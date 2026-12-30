@@ -16,13 +16,25 @@ Eine kurze Pause im Grünen bringt Abwechslung in den Stadtalltag. Der Grüne Pr
 
 Überlegen Sie vor dem Aufbruch, wie lange Sie unterwegs sein möchten und wo eine Rückkehrmöglichkeit liegt. Eine kleinere Runde mit Zeit für eine Pause kann angenehmer sein als ein langer, durchgetakteter Weg. Wer gemeinsam unterwegs ist, sollte die Route an das Tempo aller Beteiligten anpassen.
 
-Informationen über das Gebiet und seine Möglichkeiten bietet die <a href="https://www.wien.gv.at/freizeit/prater" rel="nofollow">Stadt Wien auf ihrer Seite zum Grünen Prater</a>. Für weitere Ideen zum Wiener Stadtleben und zu Ausflügen lohnt sich ein Blick auf [Blog-Wien](https://www.blog-wien.at/).
+Wer mit den Öffis anreist, findet im <a href="https://www.blog-wien.at/wien/bahnhof-praterstern-wien.html">Überblick zum Bahnhof Praterstern</a> Hinweise zur Lage des Verkehrsknotens am Eingang zum Prater. Die Verbindungen können sich ändern; prüfen Sie den Fahrplan vor der Abfahrt. Der <a href="https://www.wien.info/de/sehen-erleben/prater/hauptallee-347564" rel="nofollow">WienTourismus beschreibt die Hauptallee und das Wegenetz des Grünen Praters</a>, einschließlich Informationen zur Barrierefreiheit.
+
+## Drei Zeitbudgets für die Winterrunde
+
+Die folgenden Zeiten sind persönliche Planungsbeispiele, keine vermessenen Routen oder garantierten Gehzeiten. Starten Sie am Praterstern auf der Hauptallee und wählen Sie je nach Bodenverhältnissen einen früheren Umkehrpunkt.
+
+| Verfügbare Zeit | Vorschlag für die Einteilung |
+|---|---|
+| 30 Minuten | 10 Minuten hinaus, 10 zurück, 10 Reserve |
+| 60 Minuten | 20 Minuten hinaus, 20 zurück, 10 Pause, 10 Reserve |
+| 90 Minuten | 30 Minuten hinaus, 30 zurück, 15 Pause, 15 Reserve |
+
+Wer mit Rollator, Kinderwagen oder kleinen Kindern unterwegs ist, plant großzügiger und prüft vorab, ob Wege und Toiletten zugänglich sind. Vereinbaren Sie einen Treffpunkt, falls sich die Gruppe trennt. Der gesamte Stadtwanderweg 9 ist wesentlich länger als eine kurze Winterrunde; die Vorschläge sind daher bewusst als Hin-und-zurück-Spaziergänge gedacht.
 
 ## Wetter und Wege berücksichtigen
 
 Prüfen Sie vor dem Spaziergang die aktuelle Wetterlage. Bei Schnee und Glätte sind geeignete Schuhe und besondere Vorsicht wichtig. Nutzen Sie geräumte beziehungsweise gestreute Wege und beachten Sie örtliche Hinweise und Sperren. Bei Sturm oder starkem Schneefall kann es sinnvoll sein, den Ausflug zu verschieben.
 
-Planen Sie im Winter ausreichend Tageslicht für den Rückweg ein. Eine zusätzliche Kleidungsschicht und ein geladenes Telefon können unterwegs hilfreich sein.
+Planen Sie im Winter ausreichend Tageslicht für den Rückweg ein. Eine zusätzliche Kleidungsschicht und ein geladenes Telefon können unterwegs hilfreich sein. Nehmen Sie bei Bedarf ein warmes Getränk mit, statt sich auf geöffnete Gastronomie oder Trinkbrunnen zu verlassen. Betreten Sie keine zugefrorenen Gewässer.
 
 ## Kleine Entdeckungen statt langer Liste
 
